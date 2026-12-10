@@ -1,0 +1,53 @@
+# Binaries & APKs (Exceeds GitHub 100MB limit without LFS)
+*.apk
+*.aab
+proxyproof.apk
+client/public/*.apk
+!releases/*.apk
+
+
+# Flutter & Dart
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/app/build/
+
+# Node & Web Client
+client/node_modules/
+client/dist/
+client/.env.local
+
+# Python & Backend Server
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.db
+*.sqlite*
+server/data/*.db
+server/data/*.sqlite*
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs & Temp
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE & Editor
+.vscode/
+.idea/
+*.iml
+
+# Private Developer Documentation (Never push to git/GitHub)
+docs_private/
+private_docs/
+*documentation*.html
+*.private.html
+documentation.html
